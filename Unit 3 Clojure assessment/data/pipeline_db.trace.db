@@ -1,0 +1,12 @@
+2026-11-29 13:42:23.358302+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PROCESSED_ORDERS" not found (this database is empty); SQL statement:
+MERGE INTO processed_orders (id, customer, category, net_amount) KEY(id) VALUES (?, ?, ?, ?) [42104-224]
+2026-11-29 13:42:23.388908+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PROCESSED_ORDERS" not found (this database is empty); SQL statement:
+MERGE INTO processed_orders (id, customer, category, net_amount) KEY(id) VALUES (?, ?, ?, ?) [42104-224]
+2026-11-29 13:42:23.408073+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PROCESSED_ORDERS" not found (this database is empty); SQL statement:
+MERGE INTO processed_orders (id, customer, category, net_amount) KEY(id) VALUES (?, ?, ?, ?) [42104-224]
+2026-11-29 13:42:23.435626+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PROCESSED_ORDERS" not found (this database is empty); SQL statement:
+MERGE INTO processed_orders (id, customer, category, net_amount) KEY(id) VALUES (?, ?, ?, ?) [42104-224]
